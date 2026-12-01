@@ -1,0 +1,12 @@
+{
+  "topic": "Fast matrix multiplication",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-01T09:01:32.878215+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
