@@ -1,0 +1,12 @@
+{
+  "topic": "Exact Matrix Completion via Convex Optimization",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-01T14:02:55.098773+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
