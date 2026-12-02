@@ -1,0 +1,13 @@
+{
+  "topic": "Graph neural networks: A review of methods and applications",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-02T13:01:34.126555+00:00",
+  "source_file": "main.py",
+  "files": [
+    "custom_types.py",
+    "engine.py",
+    "main.py"
+  ]
+}
