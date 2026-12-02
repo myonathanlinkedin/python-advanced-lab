@@ -1,0 +1,12 @@
+{
+  "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-02T01:01:22.118604+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
