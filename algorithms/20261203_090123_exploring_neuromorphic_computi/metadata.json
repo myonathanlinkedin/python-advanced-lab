@@ -1,0 +1,12 @@
+{
+  "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-03T09:01:23.779817+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
