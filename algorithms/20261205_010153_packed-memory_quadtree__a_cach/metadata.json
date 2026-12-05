@@ -1,0 +1,12 @@
+{
+  "topic": "Packed-Memory Quadtree: A cache-oblivious data structure for visual exploration of streaming",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-05T01:01:53.836531+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
