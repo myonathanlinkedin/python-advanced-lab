@@ -1,0 +1,12 @@
+{
+  "topic": "Convergence acceleration of preconditioned conjugate gradient solver based on error vector",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-05T05:01:20.160937+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
