@@ -1,0 +1,12 @@
+{
+  "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-11T02:03:06.039232+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
