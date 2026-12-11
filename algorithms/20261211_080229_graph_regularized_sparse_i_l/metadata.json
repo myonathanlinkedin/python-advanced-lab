@@ -1,0 +1,12 @@
+{
+  "topic": "Graph Regularized Sparse i L /i sub 2,1 /sub Semi\u2010Nonnegative Matrix Factorization for Data",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-11T08:02:29.643148+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
