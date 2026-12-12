@@ -1,0 +1,12 @@
+{
+  "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-12T17:02:36.546450+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
