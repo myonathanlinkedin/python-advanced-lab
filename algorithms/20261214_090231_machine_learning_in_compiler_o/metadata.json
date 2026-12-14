@@ -1,0 +1,12 @@
+{
+  "topic": "Machine Learning in Compiler Optimization",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-14T09:02:31.238254+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
