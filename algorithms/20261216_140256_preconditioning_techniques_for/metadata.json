@@ -1,0 +1,13 @@
+{
+  "topic": "Preconditioning Techniques for Generalized Sylvester Matrix Equations",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-16T14:02:56.654115+00:00",
+  "source_file": "main.py",
+  "files": [
+    "custom_types.py",
+    "engine.py",
+    "main.py"
+  ]
+}
