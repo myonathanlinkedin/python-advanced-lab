@@ -1,0 +1,13 @@
+{
+  "topic": "A fast Fourier transform based direct solver for the Helmholtz problem",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-19T11:03:20.817090+00:00",
+  "source_file": "main.py",
+  "files": [
+    "custom_types.py",
+    "engine.py",
+    "main.py"
+  ]
+}
