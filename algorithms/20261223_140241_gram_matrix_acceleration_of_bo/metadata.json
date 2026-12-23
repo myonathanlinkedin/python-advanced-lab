@@ -1,0 +1,12 @@
+{
+  "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-23T14:02:41.138347+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
