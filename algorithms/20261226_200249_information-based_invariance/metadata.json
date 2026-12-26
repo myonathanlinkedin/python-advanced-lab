@@ -1,0 +1,12 @@
+{
+  "topic": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-26T20:02:49.274933+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
