@@ -1,0 +1,12 @@
+{
+  "topic": "(Almost) matrix\u2010free solver for piecewise linear functions in abs\u2010normal form",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-26T17:05:45.937363+00:00",
+  "source_file": "main.py",
+  "files": [
+    "core.py",
+    "main.py"
+  ]
+}
