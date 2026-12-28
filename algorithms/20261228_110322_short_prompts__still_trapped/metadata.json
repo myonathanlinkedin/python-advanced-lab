@@ -1,0 +1,13 @@
+{
+  "topic": "Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",
+  "language": "Python",
+  "extension": ".py",
+  "category": "python",
+  "timestamp_utc": "2026-12-28T11:03:22.969623+00:00",
+  "source_file": "main.py",
+  "files": [
+    "custom_types.py",
+    "engine.py",
+    "main.py"
+  ]
+}
